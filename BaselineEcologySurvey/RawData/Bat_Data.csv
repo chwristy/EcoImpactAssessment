@@ -1,0 +1,250 @@
+eventID,occurrenceID,basisOfRecord,individualCount,organismQuantity,organismQuantityType,occurrenceStatus,scientificName,kingdom,phylum,class,order,family,taxonRank,type
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-1,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-2,AudioMoth,1,1,individuals,1,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-3,AudioMoth,1,1,individuals,1,Nyctalus noctula,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-4,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-5,AudioMoth,1,1,individuals,1,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-6,AudioMoth,1,1,individuals,1,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-7,AudioMoth,1,1,individuals,1,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-8,AudioMoth,1,1,individuals,0,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-9,AudioMoth,1,1,individuals,1,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-10,AudioMoth,1,1,individuals,0,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-11,AudioMoth,1,1,individuals,1,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-12,AudioMoth,1,1,individuals,1,Plecotus auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-13,AudioMoth,1,1,individuals,1,Plecotus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-14,AudioMoth,1,1,individuals,1,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-15,AudioMoth,1,1,individuals,0,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-16,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-E139-1,NS-BBS-AUBA-E139-1-17,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-1,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-2,AudioMoth,1,1,individuals,1,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-3,AudioMoth,1,1,individuals,0,Nyctalus noctula,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-4,AudioMoth,1,1,individuals,0,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-5,AudioMoth,1,1,individuals,0,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-6,AudioMoth,1,1,individuals,0,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-7,AudioMoth,1,1,individuals,0,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-8,AudioMoth,1,1,individuals,0,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-9,AudioMoth,1,1,individuals,0,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-10,AudioMoth,1,1,individuals,0,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-11,AudioMoth,1,1,individuals,0,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-12,AudioMoth,1,1,individuals,0,Plecotus auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-13,AudioMoth,1,1,individuals,0,Plecotus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-14,AudioMoth,1,1,individuals,0,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-15,AudioMoth,1,1,individuals,0,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-16,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-E149-1,NS-BBS-AUBA-E149-1-17,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-1,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-2,AudioMoth,1,1,individuals,1,Plectous auritus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-3,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-4,AudioMoth,1,1,individuals,1,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-5,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-6,AudioMoth,1,1,individuals,1,Nyctalus noctula,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-7,AudioMoth,1,1,individuals,0,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-8,AudioMoth,1,1,individuals,1,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-9,AudioMoth,1,1,individuals,0,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-10,AudioMoth,1,1,individuals,0,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-11,AudioMoth,1,1,individuals,0,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-12,AudioMoth,1,1,individuals,0,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-13,AudioMoth,1,1,individuals,1,Plecotus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-14,AudioMoth,1,1,individuals,0,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-15,AudioMoth,1,1,individuals,0,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-16,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M149-1,NS-BBS-AUBA-M149-1-17,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-1,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-2,AudioMoth,1,1,individuals,1,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-3,AudioMoth,1,1,individuals,1,Plectous austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-4,AudioMoth,1,1,individuals,1,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-5,AudioMoth,1,1,individuals,0,Nyctalus noctula,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-6,AudioMoth,1,1,individuals,0,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-7,AudioMoth,1,1,individuals,0,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-8,AudioMoth,1,1,individuals,0,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-9,AudioMoth,1,1,individuals,0,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-10,AudioMoth,1,1,individuals,0,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-11,AudioMoth,1,1,individuals,0,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-12,AudioMoth,1,1,individuals,0,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-13,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-14,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-15,AudioMoth,1,1,individuals,0,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-16,AudioMoth,1,1,individuals,0,Plecotus auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-1,NS-BBS-AUBA-M159-1-17,AudioMoth,1,1,individuals,0,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-1,AudioMoth,1,1,individuals,1,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-2,AudioMoth,1,1,individuals,1,Nyctalus noctula ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-3,AudioMoth,1,1,individuals,1,Plecotus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-4,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-5,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-6,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-7,AudioMoth,1,1,individuals,0,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-8,AudioMoth,1,1,individuals,0,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-9,AudioMoth,1,1,individuals,0,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-10,AudioMoth,1,1,individuals,0,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-11,AudioMoth,1,1,individuals,0,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-12,AudioMoth,1,1,individuals,0,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-13,AudioMoth,1,1,individuals,0,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-14,AudioMoth,1,1,individuals,0,Plecotus auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-15,AudioMoth,1,1,individuals,0,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-16,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-E149-2,NS-BBS-AUBA-E149-2-17,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-1,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-2,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-3,AudioMoth,1,1,individuals,0,Nyctalus noctula,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-4,AudioMoth,1,1,individuals,0,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-5,AudioMoth,1,1,individuals,0,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-6,AudioMoth,1,1,individuals,0,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-7,AudioMoth,1,1,individuals,0,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-8,AudioMoth,1,1,individuals,0,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-9,AudioMoth,1,1,individuals,0,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-10,AudioMoth,1,1,individuals,0,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-11,AudioMoth,1,1,individuals,0,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-12,AudioMoth,1,1,individuals,0,Plecotus auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-13,AudioMoth,1,1,individuals,0,Plecotus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-14,AudioMoth,1,1,individuals,0,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-15,AudioMoth,1,1,individuals,0,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-16,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M149-2,NS-BBS-AUBA-M149-2-17,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-1,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-2,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-3,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-4,AudioMoth,1,1,individuals,0,Nyctalus noctula,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-5,AudioMoth,1,1,individuals,0,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-6,AudioMoth,1,1,individuals,0,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-7,AudioMoth,1,1,individuals,0,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-8,AudioMoth,1,1,individuals,0,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-9,AudioMoth,1,1,individuals,0,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-10,AudioMoth,1,1,individuals,0,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-11,AudioMoth,1,1,individuals,0,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-12,AudioMoth,1,1,individuals,0,Plecotus auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-13,AudioMoth,1,1,individuals,0,Plecotus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-14,AudioMoth,1,1,individuals,0,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-15,AudioMoth,1,1,individuals,0,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-16,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M159-2,NS-BBS-AUBA-M159-2-17,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-1,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-2,AudioMoth,1,1,individuals,1,Nyctalus noctula ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-3,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-4,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-5,AudioMoth,1,1,individuals,1,Plectos auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-6,AudioMoth,1,1,individuals,1,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-7,AudioMoth,1,1,individuals,1,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-8,AudioMoth,1,1,individuals,1,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-9,AudioMoth,1,1,individuals,1,Plecotus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-10,AudioMoth,1,1,individuals,1,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-11,AudioMoth,1,1,individuals,1,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-12,AudioMoth,1,1,individuals,1,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-13,AudioMoth,1,1,individuals,1,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-14,AudioMoth,1,1,individuals,1,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-15,AudioMoth,1,1,individuals,0,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-16,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-E159-1,NS-BBS-AUBA-E159-1-17,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-1,AudioMoth,1,1,individuals,1,Plecotus auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-2,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-3,AudioMoth,1,1,individuals,1,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-4,AudioMoth,1,1,individuals,1,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-5,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-6,AudioMoth,1,1,individuals,1,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-7,AudioMoth,1,1,individuals,1,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-8,AudioMoth,1,1,individuals,1,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-9,AudioMoth,1,1,individuals,1,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-10,AudioMoth,1,1,individuals,1,Plecotus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-11,AudioMoth,1,1,individuals,1,Nyctalus noctula ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-12,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-13,AudioMoth,1,1,individuals,0,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-14,AudioMoth,1,1,individuals,0,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-15,AudioMoth,1,1,individuals,0,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-16,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M169-1,NS-BBS-AUBA-M169-1-17,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-1,AudioMoth,1,1,individuals,1,Plecotus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-2,AudioMoth,1,1,individuals,1,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-3,AudioMoth,1,1,individuals,1,Nyctalus noctula ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-4,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-5,AudioMoth,1,1,individuals,1,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-6,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-7,AudioMoth,1,1,individuals,1,Plecotus auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-8,AudioMoth,1,1,individuals,1,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-9,AudioMoth,1,1,individuals,0,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-10,AudioMoth,1,1,individuals,0,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-11,AudioMoth,1,1,individuals,0,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-12,AudioMoth,1,1,individuals,0,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-13,AudioMoth,1,1,individuals,0,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-14,AudioMoth,1,1,individuals,0,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-15,AudioMoth,1,1,individuals,0,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-16,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-E159-3,NS-BBS-AUBA-E159-3-17,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-1,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-2,AudioMoth,1,1,individuals,1,Plecotus auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-3,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-4,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-5,AudioMoth,1,1,individuals,1,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-6,AudioMoth,1,1,individuals,1,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-7,AudioMoth,1,1,individuals,1,Nyctalus noctula ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-8,AudioMoth,1,1,individuals,0,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-9,AudioMoth,1,1,individuals,0,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-10,AudioMoth,1,1,individuals,0,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-11,AudioMoth,1,1,individuals,0,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-12,AudioMoth,1,1,individuals,0,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-13,AudioMoth,1,1,individuals,0,Plecotus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-14,AudioMoth,1,1,individuals,0,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-15,AudioMoth,1,1,individuals,0,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-16,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+NS-BBS-AUBA-M169-2,NS-BBS-AUBA-M169-2-17,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+SS-BBS-AUBA-E139-1,SS-BBS-AUBA-E139-1-1,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-E139-3,SS-BBS-AUBA-E139-3-1,AudioMoth,1,1,individuals,1,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-E139-3,SS-BBS-AUBA-E139-3-3,AudioMoth,1,1,individuals,1,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-E139-3,SS-BBS-AUBA-E139-3-3,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-2,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-3,AudioMoth,1,1,individuals,1,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-4,AudioMoth,1,1,individuals,0,Nyctalus noctula,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-5,AudioMoth,1,1,individuals,0,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-6,AudioMoth,1,1,individuals,1,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-7,AudioMoth,1,1,individuals,0,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-8,AudioMoth,1,1,individuals,1,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-9,AudioMoth,1,1,individuals,0,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-10,AudioMoth,1,1,individuals,0,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-11,AudioMoth,1,1,individuals,0,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-12,AudioMoth,1,1,individuals,0,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-13,AudioMoth,1,1,individuals,1,Plecotus auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-14,AudioMoth,1,1,individuals,0,Plecotus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-15,AudioMoth,1,1,individuals,0,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-16,AudioMoth,1,1,individuals,0,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-17,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+SS-BBS-AUBA-M149-1,SS-BBS-AUBA-M149-1-18,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-1,AudioMoth,1,1,individuals,0,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-2,AudioMoth,1,1,individuals,0,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-3,AudioMoth,1,1,individuals,0,Nyctalus noctula,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-4,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-5,AudioMoth,1,1,individuals,0,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-6,AudioMoth,1,1,individuals,0,Barbastella barbastellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-7,AudioMoth,1,1,individuals,0,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-8,AudioMoth,1,1,individuals,0,Myotis alcathoe,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-9,AudioMoth,1,1,individuals,0,Myotis mystacinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-10,AudioMoth,1,1,individuals,0,Myotis brandtii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-11,AudioMoth,1,1,individuals,0,Myotis daubentonii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-12,AudioMoth,1,1,individuals,0,Plecotus auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-13,AudioMoth,1,1,individuals,0,Plecotus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-14,AudioMoth,1,1,individuals,0,Myotis bechsteinii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-15,AudioMoth,1,1,individuals,0,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-16,AudioMoth,1,1,individuals,0,Rhinolophus ferrumequinum,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+SS-BBS-AUBA-M149-2,SS-BBS-AUBA-M149-2-17,AudioMoth,1,1,individuals,0,Rhinolophus hipposideros,Animalia,Chordata,Mammalia,Chiroptera,Rhinolophidae,species,Event
+SS-BBS-AUBA-M149-3,SS-BBS-AUBA-M149-3-1,AudioMoth,1,1,individuals,1,Pipistellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-3,SS-BBS-AUBA-M149-3-2,AudioMoth,1,1,individuals,1,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-3,SS-BBS-AUBA-M149-3-3,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M149-3,SS-BBS-AUBA-M149-3-4,AudioMoth,1,1,individuals,1,Plecotus auritus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-E149-1,SS-BBS-AUBA-E149-1-1,AudioMoth,1,1,individuals,1,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-E149-2,SS-BBS-AUBA-E149-2-1,AudioMoth,1,1,individuals,1,Myotis nattereri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-E149-2,SS-BBS-AUBA-E149-2-2,AudioMoth,1,1,individuals,1,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-E149-2,SS-BBS-AUBA-E149-2-3,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-E149-2,SS-BBS-AUBA-E149-2-4,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M159-2,SS-BBS-AUBA-M159-2-1,AudioMoth,1,1,individuals,1,Myotis natterei,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M159-2,SS-BBS-AUBA-M159-2-2,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M159-2,SS-BBS-AUBA-M159-2-3,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M159-2,SS-BBS-AUBA-M159-2-4,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M159-2,SS-BBS-AUBA-M159-2-5,AudioMoth,1,1,individuals,1,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M159-2,SS-BBS-AUBA-M159-2-6,AudioMoth,1,1,individuals,1,Pleoctus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-E159-1,SS-BBS-AUBA-E159-1-1,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-E159-2,SS-BBS-AUBA-E159-2-1,AudioMoth,1,1,individuals,1,Pipistrellus nathusii,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-E159-2,SS-BBS-AUBA-E159-2-2,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-E159-2,SS-BBS-AUBA-E159-2-3,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M169-1,SS-BBS-AUBA-M169-1-1,AudioMoth,1,1,individuals,1,Pipistrellus pipistrellus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M169-1,SS-BBS-AUBA-M169-1-2,AudioMoth,1,1,individuals,1,Pipistrellus pygmaeus ,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M169-1,SS-BBS-AUBA-M169-1-3,AudioMoth,1,1,individuals,1,Pleoctus austriacus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M169-1,SS-BBS-AUBA-M169-1-4,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event
+SS-BBS-AUBA-M169-1,SS-BBS-AUBA-M169-1-5,AudioMoth,1,1,individuals,1,Eptesicus serotinus,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,species,Event

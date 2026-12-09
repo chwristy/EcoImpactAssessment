@@ -1,3 +1,4 @@
-# This dataset was used for the ecological impact assessment of the Northern and Southern Slopes in Lochranza, Isle of Arran.
-# The repository contains two main folders: Baseline Ecological Survey and Phase 1 Habitat Survey. Each folder is further organised into subfolders, including raw data and analysed data (e.g., R scripts and supplementary tables).
-# The Baseline Ecological Survey folder contains species-level data only.
+#This dataset was used for the ecological impact assessment of the Northern and Southern Slopes in Lochranza, Isle of Arran. The repository contains two main folders: Baseline Ecological Survey and Phase 1 Habitat Survey. Each folder is further organised into subfolders, including raw data and analysed data (e.g., R scripts and supplementary tables). The Baseline Ecological Survey folder contains species-level data only.
+
+#For Baseline Ecology R:
+Initially, I intended to present species abundance (i.e. the number of individuals). However, this could be misleading because the same individual might be recorded multiple times by AudioMoth or camera traps. Therefore, I used the aggregate function in RStudio to group species records by survey component, specifically vegetation, birds, bats, and insects, which contained a relatively large number of species. This approach also helps to avoid potential inconsistencies in species identification.
